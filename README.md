@@ -1,4 +1,1 @@
-# Hello World
-
-My name is Hamza.
-This is my first GitHub repository.
+Hi, I am Hamza and this is my first GitHub exercise.
